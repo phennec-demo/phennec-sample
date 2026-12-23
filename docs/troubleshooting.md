@@ -24,3 +24,13 @@ GitHub and GitLab search covers issues, comments and plain-text files such as RE
 ## The agent does not call Phennec
 
 Ask explicitly: *"Use the Phennec MCP to …"*, or add a rule like the ones in [examples/agents/AGENTS.md](../examples/agents/AGENTS.md).
+
+## Slack messages are missing from a channel
+
+1. In the Slack sidebar, right-click the channel and choose **Copy → Copy link**.
+   Paste that link into the data source. The browser address, **Copy name**,
+   **Copy huddle link** and links to individual messages won’t work here.
+2. Add the Phennec app to **each** channel you want to sync. If one channel
+   works and another is missing, check app membership in the missing channel.
+3. Save the data source and run **Sync Now**. Check for a message from that
+   channel after the sync finishes.
